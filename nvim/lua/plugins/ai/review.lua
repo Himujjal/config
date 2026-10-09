@@ -21,6 +21,7 @@ return {
       { "<leader>rb", "<cmd>Review branch<cr>", desc = "Review branch" },
       { "<leader>rn", ":Review note<cr>", mode = { "n", "v" }, desc = "Review: note here" },
       { "<leader>re", "<cmd>Review edit<cr>", desc = "Review: edit comment" },
+      { "<leader>rs", "<cmd>Review sidekick<cr>", desc = "Review: send to sidekick" },
       { "<leader>rd", "<cmd>Review delete<cr>", desc = "Review: delete comment" },
       { "<leader>rx", "<cmd>Review export<cr>", desc = "Review: export" },
     },
